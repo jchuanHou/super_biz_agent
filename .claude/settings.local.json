@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn --version 2>&1)",
+      "Bash(wsl -- bash -c \"mvn --version 2>&1\")",
+      "Bash(wsl -- bash -c \"java --version 2>&1 || java -version 2>&1\")",
+      "Bash(wsl -- bash -c \"cat /mnt/d/App/javaEE/apache-maven-3.6.1/conf/settings.xml\" 2>&1 | head -80)",
+      "Bash(wsl -- bash -c \"ls /mnt/d/App/javaEE/apache-maven-3.6.1/mvn_repo/org/springframework/boot/ 2>/dev/null || echo 'No Spring Boot in local repo'\")",
+      "Bash(wsl -- bash -c \"cat /mnt/d/App/javaEE/apache-maven-3.6.1/conf/settings.xml\" 2>&1 | grep -A 30 '<mirrors>')",
+      "Bash(wsl -- bash -c \"ls /mnt/d/App/javaEE/apache-maven-3.6.1/mvn_repo/org/springframework/boot/spring-boot-starter-web/\")",
+      "Bash(wsl -- bash -c \"ls /mnt/d/App/javaEE/apache-maven-3.6.1/mvn_repo/com/alibaba/cloud/ai/spring-ai-alibaba-starter-dashscope/ 2>/dev/null || echo 'NOT FOUND'\" && wsl -- bash -c \"ls /mnt/d/App/javaEE/apache-maven-3.6.1/mvn_repo/com/alibaba/cloud/ai/ 2>/dev/null || echo 'NOT FOUND'\")",
+      "Bash(wsl -- bash -c \"ls '/mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02/D:\\\\App\\\\javaEE\\\\apache-maven-3.6.1\\\\mvn_repo/' 2>&1 | head -10\")",
+      "Bash(wsl -- bash -c \"ls '/mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02/D:\\\\App\\\\javaEE\\\\apache-maven-3.6.1\\\\mvn_repo/com/alibaba/cloud/ai/' 2>/dev/null || echo 'NOT FOUND'\")",
+      "Bash(wsl -- bash -c \"ls '/mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02/D:\\\\App\\\\javaEE\\\\apache-maven-3.6.1\\\\mvn_repo/org/springframework/boot/spring-boot-starter-web/' 2>/dev/null\")",
+      "Bash(wsl -- bash -c \"find '/mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02/D:\\\\App\\\\javaEE\\\\apache-maven-3.6.1\\\\mvn_repo/org/springframework/' -name '*.jar' 2>/dev/null | head -5\")",
+      "Bash(wsl -- bash -c \"find '/mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02/D:\\\\App\\\\javaEE\\\\apache-maven-3.6.1\\\\mvn_repo/org/springframework/boot/spring-boot-starter-web/3.2.0/' -type f\" 2>&1)",
+      "Bash(wsl -- bash -c \"find '/mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02/D:\\\\App\\\\javaEE\\\\apache-maven-3.6.1\\\\mvn_repo/org/springframework/' -name 'spring-web-*.jar' 2>/dev/null\" && wsl -- bash -c \"find '/mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02/D:\\\\App\\\\javaEE\\\\apache-maven-3.6.1\\\\mvn_repo/org/slf4j/' -name '*.jar' 2>/dev/null | head -3\")",
+      "Bash(wsl -- bash -c \"cd /mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02 && mvn dependency:resolve 2>&1 | tail -40\")",
+      "Bash(wsl -- bash -c \"cd /mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02 && mvn compile 2>&1 | tail -30\")",
+      "Bash(wsl -- bash -c \"cd /mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02 && mvn compile -X 2>&1 | grep 'Classpath:' | head -3\")",
+      "Bash(wsl -- bash -c \"cd /mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02 && mvn compile -X 2>&1 | grep -A 5 'Classpath:' | head -20\")",
+      "Bash(wsl -- bash -c \"cat ~/.m2/settings.xml 2>/dev/null || echo 'No user settings.xml'\")",
+      "Bash(wsl -- bash -c \"mkdir -p ~/.m2 && cat > ~/.m2/settings.xml << 'XMLEOF'\n<?xml version=\\\\\"1.0\\\\\" encoding=\\\\\"UTF-8\\\\\"?>\n<settings xmlns=\\\\\"http://maven.apache.org/SETTINGS/1.0.0\\\\\"\n          xmlns:xsi=\\\\\"http://www.w3.org/2001/XMLSchema-instance\\\\\"\n          xsi:schemaLocation=\\\\\"http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd\\\\\">\n  <localRepository>/mnt/d/App/javaEE/apache-maven-3.6.1/mvn_repo</localRepository>\n  <mirrors>\n    <mirror>\n      <id>alimaven</id>\n      <mirrorOf>central</mirrorOf>\n      <name>阿里云公共仓库</name>\n      <url>https://maven.aliyun.com/repository/public</url>\n    </mirror>\n  </mirrors>\n</settings>\nXMLEOF\necho 'Created ~/.m2/settings.xml'\")",
+      "Bash(wsl -- bash -c \"cd /mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02 && mvn compile 2>&1 | tail -15\")"
+    ]
+  }
+}

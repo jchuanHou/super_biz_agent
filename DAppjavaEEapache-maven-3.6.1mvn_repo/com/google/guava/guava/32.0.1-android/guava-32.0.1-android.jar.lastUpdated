@@ -1,0 +1,4 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sun Mar 15 22:45:08 CST 2026
+@default-alimaven-https\://maven.aliyun.com/repository/public/.lastUpdated=1773585908478
+https\://maven.aliyun.com/repository/public/.error=Could not transfer artifact com.google.guava\:guava\:jar\:32.0.1-android from/to alimaven (https\://maven.aliyun.com/repository/public)\: /mnt/d/CS/oncall_agent/SuperBizAgent-release-2026-01-02/D\:\\App\\javaEE\\apache-maven-3.6.1\\mvn_repo/com/google/guava/guava/32.0.1-android/guava-32.0.1-android.jar.part.lock (No such file or directory)
